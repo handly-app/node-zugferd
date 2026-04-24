@@ -1,8 +1,12 @@
 {
-	"name": "node-zugferd",
-	"description": "A Node.js library for creating ZUGFeRD/Factur-X compliant documents. Generating XML and embedding it into PDF/A files, enabling seamless e-invoicing and digital document compliance.",
-	"version": "0.1.1-beta.1",
+	"name": "@handly-app/node-zugferd",
+	"description": "Handly fork of node-zugferd (jslno/node-zugferd) with reorderSchema patch for CII XML element ordering under the EN16931 profile.",
+	"version": "0.1.2-handly.1",
 	"type": "module",
+	"publishConfig": {
+		"registry": "https://npm.pkg.github.com",
+		"access": "restricted"
+	},
 	"scripts": {
 		"build": "tsup --clean --dts",
 		"dev": "tsup --watch --sourcemap",
@@ -29,13 +33,13 @@
 		"pdf-attachment",
 		"xml-creation"
 	],
-	"author": "Joél de Oliveira Solano da Silva",
+	"author": "Joél de Oliveira Solano da Silva (upstream) / Handly (fork)",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/jslno/node-zugferd.git",
+		"url": "https://github.com/handly-app/node-zugferd.git",
 		"directory": "packages/node-zugferd"
 	},
-	"homepage": "https://node-zugferd.jsolano.de",
+	"homepage": "https://github.com/handly-app/node-zugferd",
 	"license": "MIT",
 	"devDependencies": {
 		"@biomejs/biome": "1.9.4",
